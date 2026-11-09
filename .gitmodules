@@ -1,0 +1,3 @@
+[submodule "pxe/ipxe"]
+	path = pxe/ipxe
+	url = https://github.com/ipxe/ipxe.git
