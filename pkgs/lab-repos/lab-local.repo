@@ -1,0 +1,5 @@
+[lab]
+name=Lab Local
+baseurl=http://172.27.42.1/rocky$releasever
+gpgcheck=0
+enabled=1
