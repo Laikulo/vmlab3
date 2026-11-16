@@ -1,0 +1,8 @@
+[epel]
+name=EPEL
+baseurl=http://172.27.42.1/epel/$releasever/Everything/$basearch/
+gpgcheck=1
+enabled=1
+countme=1
+metadata_expire=6h
+gpgkey=http://172.27.42.1/epel/RPM-GPG-KEY-EPEL-$releasever
