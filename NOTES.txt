@@ -2,8 +2,8 @@ SYSTEMS:
 netsvcs - Network services: DHCP,DNS,Proxy,Repos
 
 USERS:
-root/xyzzy42!
-labmin/xyzzy42!
+root/Xyzzy42!
+labmin/Xyzzy42!
 
 HOST	MAC					IP
 netsvcs	2:13:37:00:00:01	172.27.42.1

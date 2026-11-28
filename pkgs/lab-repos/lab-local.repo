@@ -1,5 +1,6 @@
 [lab]
 name=Lab Local
-baseurl=http://172.27.42.1/rocky$releasever
-gpgcheck=0
+baseurl=http://172.27.42.1/labrepo/rocky$releasever
+gpgcheck=1
 enabled=1
+gpgkey=/var/lib/rpm/gpg/RPM-GPG-KEY-LABMIN

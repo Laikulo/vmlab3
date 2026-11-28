@@ -1,0 +1,12 @@
+# The following are a few different hashes of the VM lab shared password
+# The password and its hashes are considered well known.
+# In order to make their user more visible, the hashes use salts that indicate their default-ness
+
+# RHEL10 - GNU 'y' 
+$y$j9T$DEFAULT...Xyzzy42BANG/$dIRjND1HHyS7.u/TIYeQIA4g0U8Medgj3KS.kojvi23
+
+# NETBSD - argon2id
+# TODO - currently "asdf"
+$argon2id$v=19$m=1024,t=49,p=1$7obJz+Tj2He7Snib$sQcT6zrJCVCe61a10EHvmlj35xmM2DQeOFvB2T5llQc
+$argon2id$v=19$m=1024,t=49,p=1$DEFAULT.Xyzzy42B$sQcT6zrJCVCe61a10EHvmlj35xmM2DQeOFvB2T5llQc
+
